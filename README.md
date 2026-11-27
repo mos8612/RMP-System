@@ -1,7 +1,5 @@
 <div align="center">
 
-# RMP System (Risk Management Program)
-
 [![시연 영상](https://img.youtube.com/vi/XCVWKAqvQ0w/hqdefault.jpg)](https://www.youtube.com/watch?v=XCVWKAqvQ0w)
 
 **유해물질 취급 현장의 출입 보안과 자동 입출고를 통합 관리하는 스마트 안전 시스템 🛡️**
