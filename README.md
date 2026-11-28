@@ -1,6 +1,6 @@
 <div align="center">
 
-[![시연 영상](https://img.youtube.com/vi/XCVWKAqvQ0w/hqdefault.jpg)](https://www.youtube.com/watch?v=XCVWKAqvQ0w)
+[![시연 영상](https://img.youtube.com/vi/l75WvogsCqc/hqdefault.jpg)](https://youtu.be/l75WvogsCqc)
 
 **🛡️ 유해물질 취급 현장의 출입 보안과 자동 입출고를 통합 관리하는 스마트 안전 시스템**
 
@@ -23,6 +23,16 @@ PLC를 중심으로 센서·통신·3D 디지털 트윈·통합 관제 UI를 하
 - **통신 프로토콜**: Ethernet, RS232
 - **하드웨어**: 서보모터(X·Z축), 리니어 모터, 라이트 커튼, 바코드 리더기, 비상 정지 스위치, 3색등, 부저, 웹캠(CCTV)
 
+# 트러블슈팅
+
+> 각 항목의 **Detail** 버튼을 클릭하면 원인 분석과 해결 과정을 담은 상세 문서로 이동합니다.
+
+| 문제 항목 | 문제 · 해결 요약 | 상세 문서 |
+| :--- | :--- | :---: |
+| **⚙️ 서보 순차제어와 안전 인터록 연동** | **문제** : X·Z축 서보 순차 구동 중 위험 접근 시 즉각적인 안전 정지 제어 필요<br>**해결** : 위치제어 M코드 순차 구동과 라이트 커튼·비상 정지 인터록 연동 안정화 | [![Detail](https://img.shields.io/badge/Detail-24292F?style=flat-square&logo=readthedocs&logoColor=white)](./docs/troubleshooting.md#1-서보-순차제어와-안전-인터록-연동) |
+| **📊 PLC와 Genesis64 간 실시간 데이터 동기화** | **문제** : PLC 입출고 제어 신호와 관제 UI 이력·진행률 간 실시간 연동 필요<br>**해결** : Q·R 시리즈 PLC 신호를 관제 UI 활동 로그·진행률·알림에 실시간 반영 | [![Detail](https://img.shields.io/badge/Detail-24292F?style=flat-square&logo=readthedocs&logoColor=white)](./docs/troubleshooting.md#2-plc와-genesis64-간-실시간-데이터-동기화) |
+| **🔐 바코드 RS232 통신 연동과 권한 검증** | **문제** : 사원증 바코드 데이터 수신 처리 및 비인가 작업자 접근 통제 필요<br>**해결** : RS232 바코드 데이터 처리와 비인가 접근 차단·경고 알림 로직 구현 | [![Detail](https://img.shields.io/badge/Detail-24292F?style=flat-square&logo=readthedocs&logoColor=white)](./docs/troubleshooting.md#3-바코드-rs232-통신-연동과-권한-검증) |
+
 # 주요 기능 소개
 
 ### 1. 출입 인증
@@ -31,7 +41,7 @@ PLC를 중심으로 센서·통신·3D 디지털 트윈·통합 관제 UI를 하
 - 유해물질을 다루기 위해 `물품 반납` 또는 `반출`을 선택하면 사원증을 다시 인식해 작업 권한을 검증합니다.
 - 비인가 인원이 접근하거나 권한 확인에 실패하면 설비 조작을 차단하고 관제 화면에 경고 알림을 띄웁니다.
 
-<img width="220" height="305" alt="02b1ff4e3adda4a6c06698791de0a473 (1)" src="https://github.com/user-attachments/assets/9a3c1bfa-6212-42a2-9acc-0c2c5847ebad" />
+<img width="300" alt="RMP 바코드인식" src="https://github.com/user-attachments/assets/0c0ebdc7-f211-4881-bfb2-10eadea71fc5" />
 
 ### 2. 자동 입출고 제어
 
@@ -39,7 +49,7 @@ PLC를 중심으로 센서·통신·3D 디지털 트윈·통합 관제 UI를 하
 - 작업자가 대상 물품과 항목을 선택하면 서보 순차 제어와 리니어 모터 구동을 통해 지정 위치의 유해물질을 자동으로 반출하거나 반납합니다.
 - 작동 중에는 3색등과 부저로 설비 상태를 알리며, 라이트 커튼에 사람이나 물체가 감지되거나 비상 정지 스위치가 눌리면 즉시 동작을 멈춰 안전을 확보합니다.
 
-<img width="220" height="305" alt="02b1ff4e3adda4a6c06698791de0a473 (1)" src="https://github.com/user-attachments/assets/9a3c1bfa-6212-42a2-9acc-0c2c5847ebad" />
+<img width="300" alt="RMP 안전센서" src="https://github.com/user-attachments/assets/376c6c52-3653-4581-9cc0-c32ebd077b4c" />
 
 ### 3. 3D 디지털 트윈 연동
 
@@ -47,7 +57,7 @@ PLC를 중심으로 센서·통신·3D 디지털 트윈·통합 관제 UI를 하
 - 수집된 서보모터 파라미터가 가상 모델에 즉시 반영되어, 실제 기구의 움직임이 3D 시뮬레이션 화면에 동일하게 재현됩니다.
 - 현장 장비에 직접 접근하지 않고도 원격에서 설비의 물리적 동작 상태와 이상 여부를 입체적으로 확인할 수 있습니다.
 
-<img width="220" height="305" alt="02b1ff4e3adda4a6c06698791de0a473 (1)" src="https://github.com/user-attachments/assets/9a3c1bfa-6212-42a2-9acc-0c2c5847ebad" />
+<img width="300" alt="RMP 디지털트윈" src="https://github.com/user-attachments/assets/36917552-965d-476d-a44a-2457ca131b30" />
 
 ### 4. 통합 관제 모니터링
 
@@ -55,19 +65,11 @@ PLC를 중심으로 센서·통신·3D 디지털 트윈·통합 관제 UI를 하
 - 진행 중인 입출고 작업은 `시작–수거–반납–완료` 단계와 진행률(%)로 시각화되어 현재 공정 상태를 직관적으로 파악할 수 있습니다.
 - 관제 화면에 연동된 실시간 웹캠과 경고 알림을 통해 현장 상황과 보안 이상 징후를 상시 감시합니다.
 
-<img width="220" height="305" alt="02b1ff4e3adda4a6c06698791de0a473 (1)" src="https://github.com/user-attachments/assets/9a3c1bfa-6212-42a2-9acc-0c2c5847ebad" />
+<img width="300" alt="RMP UI" src="https://github.com/user-attachments/assets/c9f55472-8495-4958-91e5-4a1f6696771d" />
 
 # 시스템 아키텍처
 
-<img width="447" height="447" alt="images" src="https://github.com/user-attachments/assets/85b2baf8-fc28-404c-b014-687192dd26d1" />
-
-# 트러블슈팅
-
-| 항목 | 핵심 내용 | 상세 문서 |
-| :--- | :--- | :---: |
-| **서보 순차제어와 안전 인터록 연동** | 위치제어 M코드 기반 X·Z축 순차 구동과 라이트 커튼·비상 정지 인터록 안정화 | [바로가기](./docs/troubleshooting.md#1-서보-순차제어와-안전-인터록-연동) |
-| **PLC와 Genesis64 간 실시간 데이터 동기화** | Q·R 시리즈 PLC 입출고 신호를 관제 UI 활동 로그·진행률·알림에 실시간 반영 | [바로가기](./docs/troubleshooting.md#2-plc와-genesis64-간-실시간-데이터-동기화) |
-| **바코드 RS232 통신 연동과 권한 검증** | 사원증 바코드 인식 데이터 처리와 비인가 접근 차단·경고 알림 로직 구현 | [바로가기](./docs/troubleshooting.md#3-바코드-rs232-통신-연동과-권한-검증) |
+<img width="800" alt="RMP 플로우차트" src="https://github.com/user-attachments/assets/d1c77f37-5325-4218-829a-b108d1076b01" />
 
 # 팀원 소개
 
