@@ -1,5 +1,3 @@
-> 프로젝트의 자세한 내용이 궁금하다면? 👉 [**RMP System 소개 바로가기**](./docs/project-overview.md)
-
 <table>
   <tr>
     <td align="center" width="50%">
@@ -11,6 +9,14 @@
       <img src="https://github.com/user-attachments/assets/d1c77f37-5325-4218-829a-b108d1076b01" alt="RMP 플로우차트" width="100%" />
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <a href="https://youtu.be/l75WvogsCqc"><b>RMP System 시연 영상 (클릭해서 보기)</b></a>
+    </td>
+    <td align="center">
+      <b>스마트 안전 시스템 동작 흐름도</b>
+    </td>
+  </tr>
 </table>
 
 <div align="center">
@@ -20,6 +26,8 @@
 </div>
 
 작업자가 GOT 화면에서 바코드 사원증으로 본인 인증을 마치고 물품을 선택하면, PLC가 X·Z축 서보모터와 리니어 모터를 제어해 유해물질을 자동으로 반출·반납합니다. 동작 중 라이트 커튼에 사람이나 물체가 감지되거나 비상 정지 스위치가 눌리면 설비를 즉시 멈춰 안전을 확보합니다. 이 과정에서 발생하는 설비 움직임과 작업 이력은 3D 디지털 트윈과 통합 관제 UI에 실시간으로 연동됩니다.
+
+> 프로젝트의 자세한 내용이 궁금하다면? 👉 [**RMP System 소개 바로가기**](./docs/project-overview.md)
 
 # 구현 기술
 
